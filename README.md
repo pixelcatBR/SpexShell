@@ -1,6 +1,4 @@
-# SPEX Shell
-
-## A standalone shell for Linux.
+# SPEX Shell: A standalone shell for Linux.
 
 SPEX Shell is an independent shell environment designed to work alongside different Linux desktop environments and window managers.
 
