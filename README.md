@@ -55,6 +55,6 @@ SPEX Shell is currently under development.
 
 Features, compatibility and installation procedures may change as development progresses.
 
-License
+# License
 
 The license is the MIT license; please read the license document for more details. 
